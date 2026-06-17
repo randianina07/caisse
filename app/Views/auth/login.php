@@ -1,20 +1,28 @@
 
+
 <?= $this->section('title') ?>Connexion<?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
-<h1 class="page-title">Connexion</h1>
-
 <div class="card form-card">
-    <form method="post" action="/login">
+    <div style="text-align: center; margin-bottom: 24px;">
+        <h2 class="page-title">Connexion</h2>
+        <p class="page-sub">Accès à l'interface de vente</p>
+    </div>
+
+    <form method="post" action="<?= base_url('auth/login') ?>">
         <div class="field">
-            <label for="nom">Nom</label>
-            <input type="text" id="nom" name="nom" placeholder="caissier1" required>
+            <label for="nom">Nom du caissier</label>
+            <input type="text" id="nom" name="nom" placeholder="Ex: caissier1" required>
         </div>
+        
         <div class="field">
             <label for="mot_de_passe">Mot de passe</label>
-            <input type="password" id="mot_de_passe" name="mot_de_passe" placeholder="caissier1" required>
+            <input type="password" id="mot_de_passe" name="mot_de_passe" placeholder="••••••••" required>
         </div>
-        <button type="submit" class="btn btn-primary btn-block">Se connecter</button>
+        
+        <div style="margin-top: 24px;">
+            <button type="submit" class="btn btn-primary btn-block">Se connecter</button>
+        </div>
     </form>
 </div>
 <?= $this->endSection() ?>
