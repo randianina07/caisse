@@ -1,0 +1,46 @@
+CREATE TABLE user (
+    id INTEGER PRIMARY KEY AUTO_INCREMENT,
+    nom TEXT NOT NULL,
+    password TEXT NOT NULL
+);
+
+CREATE TABLE caisse (
+    id INTEGER PRIMARY KEY AUTO_INCREMENT,
+    numero_caisse TEXT NOT NULL
+);
+
+CREATE TABLE categorie (
+    id INTEGER PRIMARY KEY AUTO_INCREMENT,
+    nom TEXT NOT NULL
+);
+
+CREATE TABLE produits (
+    id INTEGER PRIMARY KEY AUTO_INCREMENT,
+    designation TEXT NOT NULL,
+    id_categorie INTEGER NOT NULL,
+    prix REAL NOT NULL
+);
+
+CREATE TABLE stock (
+    id INTEGER PRIMARY KEY AUTO_INCREMENT,
+    id_produit INTEGER NOT NULL,
+    type_mouvement TEXT NOT NULL,
+    quantite INTEGER NOT NULL,
+    date DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE achat (
+    id INTEGER PRIMARY KEY AUTO_INCREMENT,
+    id_caisse INTEGER NOT NULL,
+    date_achat DATETIME DEFAULT CURRENT_TIMESTAMP,
+    id_user INTEGER NOT NULL
+);
+
+CREATE TABLE achat_fille (
+    id INTEGER PRIMARY KEY AUTO_INCREMENT,
+    id_achat INTEGER NOT NULL,
+    id_produit INTEGER NOT NULL,
+    quantite INTEGER NOT NULL
+);
+
+
