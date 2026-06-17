@@ -31,6 +31,7 @@ class CreateProduits extends Migration
         ]);
 
         $this->forge->addKey('id', true);
+        $this->forge->addForeignKey('id_categorie', 'categorie', 'id', 'CASCADE', 'CASCADE');
         $this->forge->createTable('produits');
     }
 
