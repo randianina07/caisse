@@ -16,7 +16,7 @@
         </div>
         
         <div class="field">
-            <label for="mot_de_passe">Mot de passe</label>
+            <label for="mot_de_passe">Mot de passe (ex : caissier1)</label>
             <input type="password" id="mot_de_passe" name="mot_de_passe" placeholder="••••••••" required>
         </div>
         

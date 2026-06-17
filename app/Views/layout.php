@@ -27,7 +27,7 @@
         .nav-links a:hover{color:var(--ink);text-decoration:none}
         .nav-user{color:var(--ink);font-weight:600}
         
-        /* Badge spécifique pour la caisse active exigé par le sujet */
+    
         .caisse-badge{background:#EEF0FB;color:var(--primary);padding:4px 12px;border-radius:8px;font-weight:700;font-size:.85rem}
 
         .container{max-width:920px;margin:0 auto;padding:32px 20px 56px}
@@ -70,7 +70,6 @@
         .muted-note{color:var(--muted);font-size:.85rem;margin-top:16px;text-align:center}
         .foot{max-width:920px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-size:.8rem}
 
-        /* Classes utilitaires pour aligner les achats (Partie Haute / Basse) */
         .row{display:flex;gap:20px;margin-bottom:20px}
         .col-6{flex:1}
 
@@ -85,9 +84,9 @@
                 Caisse
             </a>
             
-            <?php if ($this->session->userdata('caisse_numero')): ?>
+            <?php if ($this->session->userdata('id_caisse')): ?>
                 <span class="caisse-badge">
-                     <?php echo $this->session->userdata('caisse_numero'); ?>
+                     <?php echo $this->session->userdata('id_caisse'); ?>
                 </span>
             <?php endif; ?>
 
