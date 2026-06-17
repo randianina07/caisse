@@ -6,6 +6,11 @@ use App\Models\UserModel;
 
 class Auth extends BaseController
 {
+    public function loginForm()
+    {
+        return view('auth/login');
+    }
+
     public function login()
     {
         
@@ -33,7 +38,7 @@ class Auth extends BaseController
             return redirect()->back()->with('error', 'Identifiants invalides.');
         }
 
-        return view('auth/login');
+        return redirect()->to('/auth/login');
     }
 
     public function logout()
